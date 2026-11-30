@@ -5,10 +5,14 @@ A complete guide on the best resources to use for building Commander decks. This
 ===accordion
 ===panel: Card & Deck Resources
 
+## Card & Deck Resources
+
 These websites will be your best sources for details about cards
 
 ===accordion
 ===panel: Card Databases
+
+### Card Databases
 
 #### EDHRec
 
@@ -70,6 +74,8 @@ There are many other deck building websites out there, you can Google search for
 ===accordion
 ===panel: Card Cataloging
 
+## Card Cataloging
+
 Once you have accumulated 1000's of paper cards, you need to start tracking your collection digitally so that you can easily reference it and look up which cards you own. These apps typically include the ability to scan your card with your phone's camera to identify it and add it to a collection in your account. You can usually export the collection in various formats for usage with different websites.
 
 #### Shiny
@@ -89,6 +95,8 @@ Another very popular app for building and maintaining your digital card catalogu
 
 ===accordion
 ===panel: Digital Play Platforms
+
+## Digital Play Platforms
 
 Once you have built a prototype of your deck, you will want to take it for real play tests in order to see how it performs. There are two basic types of platforms for this: rules engines, and table top simulators.
 
@@ -110,7 +118,19 @@ Using Card Forge is critical for deck building, because it lets you run play tes
 
 Once your deck can consistently win against the AI in Card Forge, its usually safe to start piecing it together in paper to try out at the LGS for further testing and review.
 
-Note that Card Forge runs on Windows, macOS, Android, and Linux. Notably absent is iOS. My suggestion, is to get a "cheap" Android tablet in the ~11" size range that has at least 8GB RAM (and a kick-stand or folio-stand included), and use that as your primary Forge platform. You can also use Android phones with great success. Performance on the game is generally good unless you or an opponent accumulates 10's of Tokens, in which case the game can suffer severe lag (it has to calculate possible interactions between every card and every token, for every game action), so try to avoid playing [[Scute Swarm]] and similar uncontrollable Token-makers. Also notes that the game tends to crash if a single game object or creature accumulates more than 1 billion counters. So avoid that as well (looking at you [[Mossborn Hydra]]).
+Note that Card Forge runs on Windows, macOS, Android, and Linux. Notably absent is iOS. My suggestion, is to get a "cheap" Android tablet in the ~11" size range that has at least 8GB RAM (and a kick-stand or folio-stand included; example [here](https://www.amazon.com/dp/B0FGYGBY3C)), and use that as your primary Forge platform. You can also use Android phones with great success. Performance on the game is generally good unless you or an opponent accumulates 10's of Tokens, in which case the game can suffer severe lag (it has to calculate possible interactions between every card and every token, for every game action), so try to avoid playing [[Scute Swarm]] and similar uncontrollable Token-makers. Also notes that the game tends to crash if a single game object or creature accumulates more than 1 billion counters. So avoid that as well (looking at you [[Mossborn Hydra]]).
+
+#### Endstep
+
+- https://endstep.cc/
+
+An online platform that hosts Forge on their own server with matchmaking and lobbies so you can play against other people. Relatively new. Works well.
+
+#### Manabrew
+
+- https://manabrew.app/
+
+Similar concept to Endstep except its running Forge directly in your web browser, with a more web native UI.
 
 #### X-Mage
 
@@ -158,6 +178,8 @@ you can play the official digital versions of Magic on [Arena](https://magic.wiz
 
 ===accordion
 ===panel: Using AI Tools for Deck Building
+
+## Using AI Tools for Deck Building
 
 🔥 WARNING: Hot spicy takes incoming! AI and its usage is a controversial and contentious topic 🔥
 
@@ -216,6 +238,8 @@ Now that you have all this set up, to start building a deck, you do not actually
 
 Once you have the Chat started with the AI, you will want to verify any proposed cards on Scryfall. Make sure to push back against it on any areas that it gets wrong, make sure it is looking up card texts from the Internet instead of from memory as needed, and force it to explain its reasonings clearly behind card swaps and deck adjustments.
 
+- You can see an example of what this all looks like in the demo chat shared [here](https://claude.ai/share/123aec04-d341-44d3-8098-70a05623ce59)
+
 As the LLM proposes changes, you can selectively update your prototype deck list in Moxfield, re-export the deck, play test the updated deck repeatedly, and report the findings back to the LLM. Make sure to emphasize the areas that seem to be underperforming, and include the details about your good and bad results in play tests.
 
 To assist with this process, I also start searching Scryfall for cards in the deck's Color Identity that have synergistic effects and keywords and include them in the Sideboard / Considering lists included with the LLM deck list prompts, and specifically ask it for evaluations of the included cards.
@@ -232,10 +256,14 @@ The important conclusion here is that the AI is just another tool to use, along 
 ===accordion
 ===panel: Proxies & Card Sources
 
+## Proxies & Card Sources
+
 Now that you have thoroughly play tested your deck digitally (for free!) its time to start assembling a paper version of the deck, preferably without breaking the bank.
 
 ===accordion
 ===panel: Buying real cards
+
+### Buying real cards
 
 You are gonna want to order any preferred real copies of cards from platforms such as [ManaPool](https://manapool.com/), [TCG Player](https://www.tcgplayer.com/), or simply [eBay](https://www.ebay.com/). I find that ManaPool is one of the best sources, because it gives you the option to pay for tracked shipping. This is typically required for orders $50+ USD, but is a boon even for smaller orders in the USA that can easily get lost or delayed by USPS. Tracked shipping is much more reliable and much faster, for both real and proxy cards. TCG Player does not expose these shipping options so it can be unpredictable what type of shipping you get, and so its very common for TCG Player orders shipped untracked via USPS to get lost, rejected, or take 3+ weeks to arrive.
 
@@ -246,6 +274,8 @@ It can still be economical to buy real cards especially for cards that cost less
 
 ===accordion
 ===panel: Proxy Cards
+
+### Proxy Cards
 
 The section you have all been waiting for. Now its time to start looking at options online for proxy cards. There are many.
 
@@ -258,7 +288,9 @@ In general, there are two types of proxy cards you will encounter:
 ===accordion
 ===panel: Custom Printed Proxy Cards
 
-#### MPCFill + MPC
+#### Custom Printed Proxy Cards
+
+##### MPCFill + MPC
 
 - https://mpcfill.com/
   - https://github.com/chilli-axe/mpc-autofill
@@ -272,14 +304,14 @@ This combination of MPC + MPCFill results in high quality cards, albeit with non
 
 The card fronts and arts provided on MPCFill are *not* original card scans. They are typically made by hand by members of the MPCFill Community in an effort to provide "open source" versions of MTG card fronts for use with proxy play. As such, many (if not all) MPCFill card fronts will include deliberate discrepancies compared to the original cards, including things such as different or missing set logos, altered or missing Copyright text, lack of holographic stamps, and other changes to the card frames and typesetting. These cards are always printed with non-standard backs to identify them as proxy cards and not original MTG cards.
 
-MakePlayingCards' product is one of the higher quality ones on the market, especially when ordered with S33 paper, they feel like "real" playing cards and not cheap knock offs. You will want to use the main designer website at https://www.makeplayingcards.com/ to upload your deck (either via pasting in plain-text or, preferred, supplying a public Moxfield etc. deck list URL), then when you are finished custominzing your deck save the .XML file (important!) and run it via command line tool https://github.com/chilli-axe/mpc-autofill/releases/tag to upload the final design straight to the MPC website for checkout. Make sure to use the S33 paper stock for good results.
+MakePlayingCards' product is one of the higher quality ones on the market, especially when ordered with S33 paper, they feel like "real" playing cards and not cheap knock offs. You will want to use the main designer website at https://mpcfill.com/ to upload your deck (either via pasting in plain-text or, preferred, supplying a public Moxfield etc. deck list URL), then when you are finished custominzing your deck save the .XML file (important!) and run it via command line tool https://github.com/chilli-axe/mpc-autofill/releases/tag to upload the final design straight to the MPC website for checkout. Make sure to use the S33 paper stock for good results.
 
 Note that the cards produced by MPC are printed and shipped from China so take this into account when estimating costs and delivery times. Delivery can take upwards of 14+ days. However the printing quality and final results are above that of other platforms so in general it is worth the wait if you are looking for these custom printed cards. Another note, since they are China-based the company seems to be subject to week-long shut down during certain Chinese holidays, so plan your orders accordingly.
 
 Prices for these cards typically run roughly $0.40/card depending on the size of your order. I would consider this to be a fantastic price considering the quality of the product, a full Commander deck can be printed for roughly $40-50, plus shipping and taxes and fees (tariffs).
 
 
-#### Self-Printed
+##### Self-Printed
 
 There are various resources and communities online that will show you how to print your own proxies at home. The MPC Fill community includes extensive guides on this. Also YouTuber's such as CryCry have detailed guides for this too such as https://www.youtube.com/watch?v=I077so_dEzU
 
@@ -291,20 +323,20 @@ You can also use MPCFill as the basis for self-printing your own proxy cards ins
 Both of these sites allow you to import or create your decklist for the purpose of printing it yourself, formatted into a PDF with the cards arranged on the page to be cut out easily. If you want to print directly to card stock, you can refer to the previously mentioned self-print guides on the printer type, paper types, and ink types to use. Or if you just need to make quick cheap proxies, you can print these PDFs onto plain office paper using any color printer, cut them out and glue them lightly to basic Land cards and then slide them into deck sleeves and call it a day. This tends to be my preferred option when I am stuck waiting 3+ weeks on "real" cards from TCG Player and just need placeholders while I am filling out the deck.
 
 
-#### Proxy Printery
+##### Proxy Printery
 
 - https://proxyprintery.com
 
 A Europe-based custom print proxy website. Notably they are one of the only vendors of holo stamps online, selling their versions of the foil holo stamps that adorn MTG Rare and Mythic Rare cards - the versions they sell include their own wizard mascot logo embedded in the foil stickers in lieu of the WotC mana symbols. The stickers look very good and are a great replacement for foil stickers on any custom cards that may need them. Due to being based in Europe, shipping times to destinations outside of Europe may be very long.
 
-#### MTG Proxy / Printing Proxies
+##### MTG Proxy / Printing Proxies
 
 - https://www.mtgproxy.com/
 - https://www.printingproxies . com/
 
 Based in the USA, this platform produces low quality custom printed cards for roughly the same price as MPC but with vastly worse quality. While MPC cards look and feel like "real" playing cards, the cards produced by MTG Proxy and its sister websites (there are several, all with the same owner) look and feel like they were printed on a cereal box. The owner of the site has many unprofessional tendencies such as soliciting customers to post positive reviews on his TrustPilot business page which he spams links to everywhere, and publicly berating customers who give negative feedback and ban them from his Discord and deletes their messages and any posts questioning the inferior quality of recieved cards. Additionally, this website hosts and uses stolen card assets from both the MPC Fill community and from Scryfall and other official MTG platforms, and many of the card fronts they provide have the holographic stamp printed on them in plain ink which looks extremely ugly in real life. Interestingly, they sell their own holo stamps to remedy this issue and they are one of the only providers on the internet who sell these. Its not clear how this business persists in the USA in spite of its blatant copyright infringement but regardless its best to not waste your time or money on them when you can get higher quality MPC + MPCFill custom printed proxies for the same price.
 
-#### NotMPC
+##### NotMPC
 
 - https://notmpc.com/
 
@@ -322,6 +354,8 @@ Overall this website is legitimate but given their quality I would typically jus
 ===accordion
 ===panel: Replica "Boot Leg" Cards
 
+#### Replica "Boot Leg" Cards
+
 There are many vendors that supply bootleg MTG cards which are intended to be 1:1 replicas of real cards. Unlike the custom printed proxy vendors who print cards to order, these cards are pre-printed and sold as-is based on available stock. Vendors restock often, and update their stock as new MTG sets are released.
 
 You can find details on several such vendors at the main reddit page
@@ -332,25 +366,39 @@ Be sure to check the Wiki for the link to the main Discord, and from the Discord
 
 Note that some vendors are themselves organizing the design and printing of the cards that they sell, while others are only resellers of cards printed by the former. Nearly all non-China based vendors fall into this second category of resellers. Prices for cards from vendors who get their own printings are usually in the range of $1.50 - $3 USD each, while prices from resellers are usually in the range of $3+ each. Foil and non-foil cards are usually the same price, or near identical price. Vendors who are organizing their own printing may or may not sell all their cards as single and may offer packs of pre-selected cards in the range of ~56 cards per pack for a price of roughly $56-65 USD per pack.
 
-#### Black Lotus (BL)
+If you decide to partake in these cards, there are some important things to keep in mind;
+
+- you need to make sure you know how to differentiate real cards from "boot leg" cards
+    - get yourself a cheap $10 [jeweler's loupe magnifier](https://www.amazon.com/dp/B08RSB7S79?th=1)
+    - review the following guides thoroughly so that you understand how to identify the printing differences between "real" and "fake" cards
+        - https://www.mtginformation.com/counterfeits
+        - https://www.threeforonetrading.com/en/fake-magic-cards
+        - https://www.scanyourmtg.com/how-to/detect-fake-counterfeit-mtg-cards/
+        - https://www.tcgplayer.com/content/article/How-to-Spot-Counterfeit-Magic-The-Gathering-Cards/60b2b195-6c1c-4364-9f9b-0de3d8ede084/
+- never resell these cards or try to pass them off as real, they are for your personal use only
+- its strongly advised to mark the backs of these cards so that you can easily differentiate them, such as with [thin removeable stickers](https://www.amazon.com/dp/B0BGL4D1TV) on the backs
+- its suggested to not store them with the rest of your bulk card collection to avoid them getting mixed up with real cards
+
+
+##### Black Lotus (BL)
 
 - blacklotuscards . com
 
 Based out of China, this vendor offers a large inventory of cards both as singles and in packs. Previously the most convenient way to order was to find the link to his Google Sheet in the Discord server and then follow the embedded links to his Ali Express pages offering the cards or packs listed. Now there is a dedicated site it seems at blacklotuscards . com . This vendor is notable for having an extensive list of pre-selected card packs which include many MTG staples. They also have sets of speciality foil cards which are very high quality.
 
-#### Underground Sea (Usea)
+##### Underground Sea (Usea)
 
 - agamecardshop . com
 
 Based out of China, this vendor also has a convenient website. If you check their Discord (linked from the main bootletmtg Discord) they also have links to a Google Sheets based decklist importer to help match up cards from your decklist to available inventory. This vendor is also notable for offering many bundles and fixed sets of common cards such as dual lands, and thus is a great place to get low cost sets of duals, shock lands, and other staples that you will need in many decks. After you place an order on the website you will usually get an email within 24hrs with the payment details (they do billing manually for orders placed online).
 
-#### BootlegMage
+##### BootlegMage
 
 - bootlegmage . com
 
 A USA based reseller offering a large inventory of cards. Their cards are high quality and this vendor is very reliable however due to popularity the processing and delivery times can be a little lengthy and sometimes unpredictable. This is a good vendor to order cards from for slightly faster delivery than you would get from a China based vendor but be sure to cross check inventory against other vendors because they often run out of stock on popular cards. They frequently update their stock so subscribe to their page for updates. Also they have (had?) a built in deck list importer in their site. Be sure to check their Discord, they are very communicative and offer good service. BootlegMage has been a staple of the community and and frequently offers help online to folks who are order from other vendors as well. Many thanks to him and his team for all their hard work.
 
-#### Tolarian Library / Last Genesis
+##### Tolarian Library / Last Genesis
 
 - lastgenesis . com
 
@@ -367,6 +415,8 @@ A USA based reseller. This one is not part of the Reddit /r/bootlegmtg group and
 
 ===accordion
 ===panel: Putting it all together
+
+## Putting it all together
 
 Between the resources described here, we have complete coverage of all the essentail resources needed to prototype, test, and build Magic the Gathering decks, especially for the Commander format.
 
