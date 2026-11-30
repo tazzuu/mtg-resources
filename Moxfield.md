@@ -379,30 +379,11 @@ If you decide to partake in these cards, there are some important things to keep
 - its strongly advised to mark the backs of these cards so that you can easily differentiate them, such as with [thin removeable stickers](https://www.amazon.com/dp/B0BGL4D1TV) on the backs
 - its suggested to not store them with the rest of your bulk card collection to avoid them getting mixed up with real cards
 
+---
 
-##### Black Lotus (BL)
+**NOTE**: due to [legal issues](https://aftermath.site/wizards-of-the-coast-magic-the-gathering-proxies-lawsuit/) the vendors are not publicly listed at this time and you should go to the mentioned subreddit for details on how to access them.
 
-- blacklotuscards . com
-
-Based out of China, this vendor offers a large inventory of cards both as singles and in packs. Previously the most convenient way to order was to find the link to his Google Sheet in the Discord server and then follow the embedded links to his Ali Express pages offering the cards or packs listed. Now there is a dedicated site it seems at blacklotuscards . com . This vendor is notable for having an extensive list of pre-selected card packs which include many MTG staples. They also have sets of speciality foil cards which are very high quality.
-
-##### Underground Sea (Usea)
-
-- agamecardshop . com
-
-Based out of China, this vendor also has a convenient website. If you check their Discord (linked from the main bootletmtg Discord) they also have links to a Google Sheets based decklist importer to help match up cards from your decklist to available inventory. This vendor is also notable for offering many bundles and fixed sets of common cards such as dual lands, and thus is a great place to get low cost sets of duals, shock lands, and other staples that you will need in many decks. After you place an order on the website you will usually get an email within 24hrs with the payment details (they do billing manually for orders placed online).
-
-##### BootlegMage
-
-- bootlegmage . com
-
-A USA based reseller offering a large inventory of cards. Their cards are high quality and this vendor is very reliable however due to popularity the processing and delivery times can be a little lengthy and sometimes unpredictable. This is a good vendor to order cards from for slightly faster delivery than you would get from a China based vendor but be sure to cross check inventory against other vendors because they often run out of stock on popular cards. They frequently update their stock so subscribe to their page for updates. Also they have (had?) a built in deck list importer in their site. Be sure to check their Discord, they are very communicative and offer good service. BootlegMage has been a staple of the community and and frequently offers help online to folks who are order from other vendors as well. Many thanks to him and his team for all their hard work.
-
-##### Tolarian Library / Last Genesis
-
-- lastgenesis . com
-
-A USA based reseller. This one is not part of the Reddit /r/bootlegmtg group and instead has (had) a reddit at https://www.reddit.com/r/CreateMTG/ . This reseller is notable for insanely fast shipping speeds. While most other USA based resellers are delivering cards in about 5-10 business days (sometimes longer), Tolarian Library somehow manages to consistenly deliver within 3-5 business days. Its not uncommon for orders placed on Saturday or Sunday to arrive at your door by Thursday or Friday. The quality of their cards is the same as all other bootleg vendors, and their website includes a deck list importer as well. They have some sort of community-based printing request system in place as well. Overall this is an extremely high quality and reputable vendor for USA-based customers. Note that they recently changed their name and their domain to "Last Genesis". Same vendor with the same high quality cards and same fast shipping.
+---
 
 ===endpanel
 ===endaccordion
