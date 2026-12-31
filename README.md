@@ -18,6 +18,12 @@ Online database of all the MTG cards in existence. Includes an API and bulk data
 
 The official WotC card database
 
+### MTG Deck With
+
+- https://mtg.deck-with.com/
+
+Search of competitive tournament decklists by card.
+
 ## Deck Builders
 
 ### Moxfield
